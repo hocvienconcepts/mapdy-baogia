@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Mapdy | Báo giá Founder &amp; đội mở điểm v1.18</title>
+<title>Mapdy × Thương hiệu | Lợi ích và báo giá</title>
 <style>
 :root{--bg:#08111f;--bg2:#0d1a2c;--card:#111f34;--card2:#142640;--muted:#8fa2bc;--text:#eef6ff;--line:rgba(255,255,255,.12);--blue:#38bdf8;--cyan:#67e8f9;--green:#22c55e;--yellow:#facc15;--orange:#fb923c;--red:#fb7185;--white:#fff;--shadow:0 24px 70px rgba(0,0,0,.35);--radius:24px;--radius2:16px;}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 0%,#123763 0%,rgba(18,55,99,0) 30%),linear-gradient(180deg,var(--bg),#060a12 100%);color:var(--text);font-family:Inter,Montserrat,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55;}
@@ -36,6 +36,26 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 .hl-row td{background:rgba(56,189,248,.06)}
 @media(max-width:1000px){.grid-2,.enterprise,.calculator,.unlock-grid,.burn-grid,.vs-bar,.principle-grid,.buy-grid,.logic-strip{grid-template-columns:1fr}.flow{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:1fr}.discount-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.nav-links{display:none}.flow,.feature-grid,.result-grid,.discount-grid{grid-template-columns:1fr}.hero{padding-top:46px}.card,.cta{padding:20px}.section{padding:34px 0}h1{font-size:40px}.price{font-size:30px}}
+
+.bl-tag{display:inline-block;border-radius:999px;padding:4px 9px;font-size:12px;font-weight:800;white-space:nowrap}
+.bl-now{background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.35);color:#bdfbd1}
+.bl-part{background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.32);color:#fff1a8}
+.bl-data{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.32);color:#b9ecff}
+.fourT{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fourT .feature b{color:var(--cyan)}
+.todo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.todo .step{min-height:0}
+.layer-row td{background:rgba(56,189,248,.09);color:#a8e6ff;font-weight:900;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:900px){.fourT,.todo{grid-template-columns:1fr}}
+
+.mod-tag{display:inline-block;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:800;white-space:nowrap;margin:2px 4px 2px 0}
+.mt-p{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.32);color:#b9ecff}
+.mt-s{background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.32);color:#fff1a8}
+.mt-h{background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.35);color:#bdfbd1}
+.layer3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.layer3 .card h3{margin:10px 0 6px;font-size:20px}.layer3 .card ul{margin:10px 0 0;padding-left:18px;color:var(--muted,#b8c4d8);font-size:14px;line-height:1.6}
+.price-line{font-size:22px;font-weight:900;margin:8px 0}.price-line small{display:block;font-size:13px;margin-top:2px;font-weight:600;opacity:.75}
+@media(max-width:1000px){.layer3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -44,12 +64,15 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 <div class="nav-inner">
 <a class="brand" href="#top"><span class="brand-mark">&#9678;</span><span>MAPDY</span></a>
 <div class="nav-links">
-<a href="#unlock">Bản Nâng cấp vs Bản trải nghiệm</a>
-<a href="#compare">Sản phẩm</a>
+<a href="#problem">Bài toán</a>
+<a href="#benefits">Lợi ích</a>
+<a href="#solutions">Giải pháp</a>
+<a href="#structure">Cơ cấu giá</a>
 <a href="#journey">Hành trình</a>
+<a href="#compare">Sản phẩm lẻ</a>
 <a href="#plans">Gói tháng</a>
+<a href="#tailored">May đo</a>
 <a href="#package-compare">So sánh gói</a>
-<a href="#burn">Truy xuất</a>
 <a href="#calculator">Tính LIR</a>
 <a href="#contact">Liên hệ</a>
 </div>
@@ -61,50 +84,223 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 <!-- ═══ HERO ═══ -->
 <section class="hero">
 <div class="wrap">
-<span class="eyebrow">🗺️ Nền tảng phân tích vị trí · v1.18 · 2026</span>
-<h1>Bạn đã thấy dữ liệu Mapdy.<br/>Đây là những gì bạn chưa thấy được.</h1>
-<p class="lead">Bản trải nghiệm cho bạn nhìn vào 1km và 4 nhóm tuổi. Khi nâng cấp, bạn thấy xa hơn, chi tiết hơn — và đủ để ra quyết định mặt bằng có căn cứ thay vì cảm tính.</p>
+<span class="eyebrow">🗺️ Mapdy × Thương hiệu · Đánh giá điểm bán &amp; chiến lược mở rộng · 2026</span>
+<h1>Điểm nào đang sống nhờ vị trí,<br/>điểm nào nhờ thương hiệu?</h1>
+<p class="lead">Mapdy giúp Thương hiệu trả lời một câu trước mọi quyết định mở hay giữ điểm: điểm nào đang sống nhờ vị trí, điểm nào đang sống nhờ thương hiệu, và điểm mới nào có đủ lý do để sống.</p>
 <div class="btns" style="justify-content:flex-start;margin-top:24px">
-<a class="btn primary" href="#unlock">Xem Bản Nâng cấp mở khóa gì</a>
+<a class="btn primary" href="#benefits">Xem 9 lợi ích cho Thương hiệu</a>
 <a class="btn" href="#package-compare">So sánh các gói</a>
+</div>
+<div class="logic-strip" style="margin-top:26px;grid-template-columns:repeat(5,1fr)">
+<div><a href="#problem">1. Bài toán</a><small>Điểm bán đang gặp gì</small></div>
+<div><a href="#benefits">2. Lợi ích</a><small>9 câu hỏi Mapdy trả lời</small></div>
+<div><a href="#first3">3. Bắt đầu</a><small>3 việc đầu + dữ liệu cần có</small></div>
+<div><a href="#journey">4. Cách làm</a><small>Hành trình ra quyết định</small></div>
+<div><a href="#plans">5. Gói &amp; giá</a><small>Chọn gói, tính chi phí</small></div>
+</div>
+<p class="note" style="margin-top:18px">Ba trong chín insight làm được ngay với dữ liệu Mapdy đang có. Sáu insight còn lại cần thêm dữ liệu nội bộ của Thương hiệu hoặc khảo sát thực địa.</p>
+</div>
+</section>
+
+<!-- ═══ BÀI TOÁN ═══ -->
+<section class="section" id="problem">
+<div class="wrap">
+<div class="section-head"><div>
+<h2>Bài toán của Thương hiệu</h2>
+<p class="sub">Với Thương hiệu, mặt bằng không chỉ là chỗ đặt quầy, mà là một trong những trụ cột của mô hình kinh doanh.</p>
+</div></div>
+<div class="card">
+<p style="margin:0 0 12px;font-size:17px;color:#dcecff">Nhìn nhanh, một điểm bán chỉ là một địa chỉ trên bản đồ. Nhưng nếu soi bằng lăng kính vận hành, mỗi điểm sống bằng số đơn hoặc lượt khách mỗi ngày, giá trị mỗi đơn và tần suất khách quay lại — dù là F&amp;B, bán lẻ, dịch vụ, y tế hay fitness.</p>
+<p style="margin:0;color:#cbdcf0">Chỉ cần đặt sai một điểm — đông người nhưng sai tệp, đẹp mặt tiền nhưng khách không dừng được, tiền thuê cao hơn sức bán — là hiệu quả của cả cụm điểm xung quanh bị kéo xuống. Với ngành biên lợi nhuận mỏng, sai một điểm đắt hơn nhiều.</p>
+</div>
+<div class="mini-title" style="margin:22px 0 10px">Đọc bằng 4T</div>
+<div class="fourT">
+<div class="feature"><b>Tệp</b>Khách mục tiêu của mô hình là ai, thuộc nhóm tuổi nào, nam hay nữ, sống hay làm việc quanh điểm? Dân số khác nhau rất xa giữa các khu và các nhóm tuổi. Đông người chưa chắc là đông đúng tệp.</div>
+<div class="feature"><b>Tâm</b>Khách quyết định theo dịp nào, vào giờ nào, vì lý do gì? Họ chọn điểm họ nhìn thấy, vào được và thấy đáng tiền trong vài giây hay sau khi cân nhắc lâu, tùy ngành.</div>
+<div class="feature"><b>Tầm</b>Khi hệ thống đã nhiều điểm, câu hỏi không còn là “mở thêm ở đâu” mà là “cả mạng lưới đang khỏe hay đang tự chia khách của nhau”.</div>
+<div class="feature"><b>Tiền</b>Mô hình kiếm tiền bằng gì, tiền thuê chiếm bao nhiêu phần doanh thu? Một điểm phải đạt đủ số đơn hoặc lượt khách để trả tiền thuê trước khi nói đến lời.</div>
+</div>
+<div class="warn" style="margin-top:18px"><b>Điều Thương hiệu cần</b> không phải thêm một bản đồ đẹp. Đó là một cách nhìn chung để cả đội cùng trả lời: điểm nào nên giữ, điểm nào nên đàm phán lại, điểm nào nên dời, và điểm mới nào đáng mở.</div>
+</div>
+</section>
+
+<!-- ═══ 9 LỢI ÍCH ═══ -->
+<section class="section" id="benefits">
+<div class="wrap">
+<div class="section-head"><div>
+<h2>9 lợi ích Mapdy mang lại cho Thương hiệu</h2>
+<p class="sub">Chín insight chia ba lớp quyết định: đánh giá mạng lưới đang có (1–5), học hình mẫu điểm thắng (6–7) và mở rộng (8–9). Mỗi dòng trả lời một câu Thương hiệu đang tự hỏi.</p>
+</div></div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>Thương hiệu đang hỏi</th><th>Mapdy trả lời bằng</th><th>Thương hiệu được gì</th><th>Khi nào có</th></tr></thead>
+<tbody>
+<tr class="layer-row"><td colspan="5">Lớp 1 · Đánh giá mạng lưới đang có</td></tr>
+<tr><td><b>1</b></td><td>Mạng lưới của mình đang dày ở đâu, trống ở đâu?</td><td>Bản đồ mạng lưới chuẩn hoá: toạ độ đã rà từng điểm, mật độ theo phường, quận, tỉnh</td><td>Một bản đồ chung cho cả đội, thay cho danh sách địa chỉ rời rạc</td><td><span class="bl-tag bl-now">Làm ngay</span></td></tr>
+<tr><td><b>2</b></td><td>Khách có đi qua điểm của mình đúng giờ mình bán không?</td><td>Hành vi tiêu dùng theo khung giờ quanh điểm, đối chiếu giờ bán thật và đếm thực địa</td><td>Chỉnh giờ mở, ca nhân sự và khuyến mãi theo giờ khách thật sự có mặt</td><td><span class="bl-tag bl-part">Một phần · cần khảo sát</span></td></tr>
+<tr><td><b>3</b></td><td>Quanh mỗi điểm có đủ khách không?</td><td>Hồ sơ Tệp theo bán kính phù hợp từng ngành (ví dụ 300–700 m): dân số 7 nhóm tuổi tách nam nữ, dân số ban ngày, trường học, văn phòng, chợ</td><td>Thấy từng nhóm tuổi nam/nữ quanh điểm, tách điểm đông nhưng sai tệp ra khỏi điểm đông đúng tệp</td><td><span class="bl-tag bl-now">Làm ngay</span></td></tr>
+<tr><td><b>4</b></td><td>Mỗi điểm đang đứng cạnh ai?</td><td>Lớp đối thủ trực tiếp (cùng ngành, cùng dịp mua, cùng tầm giá) và lớp thay thế (giải pháp khác cho cùng nhu cầu) quanh từng điểm</td><td>Biết điểm nào đang thắng nhờ ít đối thủ, điểm nào đang bị bao vây</td><td><span class="bl-tag bl-now">Làm ngay</span></td></tr>
+<tr><td><b>5</b></td><td>Các điểm của mình có đang chia khách của nhau không?</td><td>Vùng phục vụ theo phút di chuyển thật (isochrone) và phân tích chồng lấn</td><td>Quyết định gộp, dời hoặc ngừng mở thêm ở cụm đã bão hoà</td><td><span class="bl-tag bl-part">Một phần · cần doanh thu theo điểm</span></td></tr>
+<tr class="layer-row"><td colspan="5">Lớp 2 · Học hình mẫu điểm thắng</td></tr>
+<tr><td><b>6</b></td><td>Điểm thắng của mình trông như thế nào?</td><td>Điểm chuẩn hiệu suất: gom điểm theo loại mặt bằng, tìm hình mẫu điểm thắng</td><td>Tiêu chí mở mới rút ra từ chính các điểm đang thắng của Thương hiệu</td><td><span class="bl-tag bl-data">Cần dữ liệu của Thương hiệu</span></td></tr>
+<tr><td><b>7</b></td><td>Điểm nào đang trả tiền thuê cho một vị trí không xứng?</td><td>Phép thử tiền thuê: doanh thu cần có và số đơn hoặc lượt khách mỗi ngày để trả nổi tiền thuê</td><td>Danh sách điểm cần đàm phán lại giá thuê hoặc chuẩn bị dời</td><td><span class="bl-tag bl-data">Cần dữ liệu của Thương hiệu</span></td></tr>
+<tr class="layer-row"><td colspan="5">Lớp 3 · Mở rộng</td></tr>
+<tr><td><b>8</b></td><td>Nên mở tiếp ở đâu?</td><td>Vùng trắng: khu có tệp phù hợp, giống hình mẫu điểm thắng, chưa có điểm, xếp theo ưu tiên</td><td>Danh sách khu ưu tiên để đội mặt bằng đi tìm, thay vì đi tìm khắp nơi</td><td><span class="bl-tag bl-part">Làm sau insight 3 và 6</span></td></tr>
+<tr><td><b>9</b></td><td>Kênh giao hàng (food app, giao tận nơi) đang phủ tới đâu?</td><td>Vùng giao hàng của từng điểm theo phút, đối chiếu nơi khách đặt đơn</td><td>Biết chỗ nào nên mở điểm mới, chỗ nào chỉ cần mở rộng vùng giao</td><td><span class="bl-tag bl-data">Cần dữ liệu của Thương hiệu</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="warn" style="margin-top:16px"><b>Cổng quyết định cho mỗi điểm mới:</b> MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ. Điều kiện phải cụ thể, ví dụ giá thuê tối đa bao nhiêu hoặc cần xác nhận chỗ dừng xe giờ cao điểm.</div>
+</div>
+</section>
+
+<!-- ═══ 3 VIỆC TRƯỚC ═══ -->
+<section class="section" id="first3">
+<div class="wrap">
+<div class="section-head"><div>
+<h2>Ba việc nên làm trước</h2>
+<p class="sub">Bắt đầu bằng insight 1, 3 và 6: hai việc đầu làm được ngay, việc thứ ba biến chúng thành tiêu chí mở mới.</p>
+</div></div>
+<div class="todo">
+<div class="step"><div class="step-num">1</div><div class="step-icon">🗺️</div><h3>Bản đồ mạng lưới</h3><p>Mọi insight khác đứng trên toạ độ từng điểm. Không có bản đồ chuẩn thì đối thủ, ăn mòn doanh thu hay vùng trắng đều chỉ là cảm giác. Mapdy đã có quy trình chuẩn hoá và rà toạ độ cho chuỗi F&amp;B; chỉ cần danh sách điểm bán.</p><span class="pill">Insight 1</span></div>
+<div class="step"><div class="step-num">2</div><div class="step-icon">👥</div><h3>Hồ sơ Tệp 300–500 m</h3><p>Dân số theo 7 nhóm tuổi chi tiết, tách nam nữ, cùng dân số ban ngày, trường học, văn phòng, chợ. Tệp mục tiêu của từng ngành (ví dụ nam 18–35 cho fitness, hộ gia đình cho ăn sáng, 15–24 cho giới trẻ) được đọc trực tiếp từ nhóm tuổi tương ứng quanh điểm. Kết quả: danh sách điểm “đông nhưng sai tệp” và “ít người nhưng đúng tệp”.</p><span class="pill">Insight 3</span></div>
+<div class="step"><div class="step-num">3</div><div class="step-icon">🎯</div><h3>Điểm chuẩn hiệu suất</h3><p>Đặt doanh thu thật của từng điểm cạnh hồ sơ Tệp và 4T, Thương hiệu thấy được hình mẫu điểm thắng của chính mình.</p><span class="pill">Insight 6</span></div>
+</div>
+<div class="mini-title" style="margin:28px 0 10px">Thương hiệu cần chuẩn bị</div>
+<p class="sub" style="margin:0 0 14px;color:var(--muted)">Dữ liệu nội bộ là thứ biến bản đồ thành quyết định. Mapdy chỉ dùng chúng cho phân tích này.</p>
+<div class="table-wrap">
+<table style="min-width:640px">
+<thead><tr><th>Dữ liệu</th><th>Dùng cho insight</th></tr></thead>
+<tbody>
+<tr><td>Danh sách điểm: tên, địa chỉ, ngày mở, trạng thái, loại mặt bằng, diện tích</td><td>1, 3, 4, 5</td></tr>
+<tr><td>Doanh thu hoặc số đơn/lượt khách theo tháng của từng điểm, 6–12 tháng gần nhất</td><td>5, 6, 7</td></tr>
+<tr><td>Giá trị trung bình mỗi đơn và doanh thu theo khung giờ từ máy bán hàng (POS)</td><td>2, 7</td></tr>
+<tr><td>Giá thuê và thời hạn hợp đồng từng điểm</td><td>7</td></tr>
+<tr><td>Đơn giao hàng theo quận hoặc khu giao (nếu có bán qua app như GrabFood, ShopeeFood hoặc kênh tự giao)</td><td>9</td></tr>
+<tr><td>Điểm đã đóng và lý do đóng</td><td>6, 8</td></tr>
+</tbody>
+</table>
+</div>
+<div class="warn" style="margin-top:16px"><b>Mapdy không giúp Thương hiệu mở nhiều hơn.</b> Mapdy giúp mỗi điểm mới mở ra hiệu quả.</div>
+</div>
+</section>
+
+<!-- ═══ GÓI DỊCH VỤ ═══ -->
+<section class="section" id="mapping">
+<div class="wrap">
+<div class="section-head"><div>
+<h2>Công cụ nào thực hiện 9 lợi ích này?</h2>
+<p class="sub">Mỗi lợi ích được thực hiện bằng công cụ có trong gói đăng ký hoặc báo cáo mua theo điểm. Đây là cách ghép nhanh trước khi xem giá chi tiết.</p>
+</div></div>
+<div class="feature-grid">
+<div class="feature"><b>Hồ sơ Tệp, đối thủ, dân số ban ngày (3, 4)</b>Có từ Starter: 7 nhóm tuổi tách nam nữ, dân số hoạt động ban ngày, số căn hộ, bán kính 3km.</div>
+<div class="feature"><b>Vùng phục vụ và chồng lấn (5, 9)</b>Cần Isochrone, chỉ có từ Growth trở lên. Phân tích chồng lấn nằm trong gói Enterprise.</div>
+<div class="feature"><b>Chuẩn hoá cả đội, nhiều thành phố (1, 6, 8)</b>Enterprise: tiêu chí chấm điểm riêng, dashboard danh sách mặt bằng, form GO / GWC / NO-GO, Quarterly Expansion Review.</div>
+<div class="feature"><b>Quyết định điểm mới</b>LIR mua riêng theo từng điểm khi đã rút gọn còn 1–2 điểm và sắp cọc hoặc ký thuê.</div>
 </div>
 </div>
 </section>
 
-<!-- ═══ FREE → PAID UNLOCK ═══ -->
-<section class="section" id="unlock">
+<!-- ═══ GIẢI PHÁP THEO CHẶNG EXPANSION ═══ -->
+<section class="section" id="solutions">
 <div class="wrap">
 <div class="section-head"><div>
-<h2>3 thứ bạn thấy ngay khi nâng cấp</h2>
-<p class="sub">So sánh trực tiếp những gì Bản trải nghiệm giới hạn và Bản Nâng cấp mở ra — trên cùng một điểm, cùng một bản đồ.</p>
+<h2>Giải pháp Mapdy theo từng chặng mở rộng</h2>
+<p class="sub">Dữ liệu chỉ là nguyên liệu. Thương hiệu cần một quy trình đi từ "hiểu mạng lưới đang có" đến "quyết định từng điểm". Mỗi chặng dưới đây là một module có thể dùng riêng hoặc ghép thành hệ thống riêng cho Thương hiệu.</p>
 </div></div>
-<div class="unlock-grid">
-
-<div class="unlock-card uc-blue">
-<div class="uc-label">Bán kính phân tích</div>
-<div class="uc-title">1km cố định → tùy chỉnh 3km</div>
-<div class="uc-row free"><span>✕</span><span>Bản trải nghiệm: bán kính cứng 1km. Diện tích 3.14 km². Không thể kéo rộng hơn.</span></div>
-<div class="uc-row paid"><span>✓</span><span>Bản Nâng cấp: Tool Bán kính thương mại tùy chỉnh đến 3km. Diện tích 28 km². Thấy toàn bộ vùng thương mại thực tế.</span></div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Chặng</th><th>Câu hỏi của Thương hiệu</th><th>Mapdy làm gì</th><th>Đầu ra</th></tr></thead>
+<tbody>
+<tr><td><b>1. Chuẩn hoá Store</b></td><td>Cửa hàng nào đang thắng, cửa hàng nào đang yếu, vì sao?</td><td>Chuẩn hoá danh sách cửa hàng và toạ độ, gắn thuộc tính khu vực quanh từng điểm, so sánh nhóm điểm tốt với nhóm điểm yếu</td><td>Bản đồ mạng lưới chung và bộ tiêu chí "điểm thắng" của riêng Thương hiệu</td></tr>
+<tr><td><b>2. Lọc khu vực</b></td><td>Nên tìm điểm mới ở khu nào trong thành phố?</td><td>Quét cả thành phố theo ô lưới, tính vùng tiếp cận theo thời gian di chuyển thật, lọc qua nhiều lớp (tệp khách lõi, thị trường ngành, nơi tạo khách), chấm độ tương đồng với nhóm điểm thắng, cờ cảnh báo chồng lấn với cửa hàng hiện có</td><td>Danh sách khu ưu tiên có xếp hạng và lý do từng khu</td></tr>
+<tr><td><b>3. Radar đối thủ</b></td><td>Đối thủ đang đi vào đâu, khu nào họ đã chiếm?</td><td>Quét theo mạng lưới cửa hàng đối thủ, đọc hướng mở và vùng đã bão hoà, đối chiếu với khu ưu tiên ở chặng 2</td><td>Bản đồ đối thủ và danh sách khu vừa có cầu vừa còn trống</td></tr>
+<tr><td><b>4. Ước tính doanh thu và tiền thuê</b></td><td>Một khu, một mặt bằng có chịu nổi tiền thuê không?</td><td>Ước tính bằng nhiều cách độc lập (học từ cửa hàng hiện có, trần công suất, đếm khách quanh điểm), lấy mức thận trọng nhất, nêu dải sai số và cờ đáng ngờ</td><td>Doanh thu tham khảo, mức tiền thuê tối đa chịu được. Đây là ước tính hỗ trợ quyết định, không phải cam kết doanh thu</td></tr>
+<tr><td><b>5. Watchlist và Site Bank</b></td><td>Những mặt bằng nào đang theo dõi, trạng thái ra sao?</td><td>Lập danh sách theo dõi theo khu, ghi tổng quan từng mặt bằng, cập nhật trạng thái cho cả đội cùng xem</td><td>Site Bank vài mặt bằng cho mỗi khu ưu tiên, kèm tổng quan ngắn từng điểm</td></tr>
+<tr><td><b>6. Sourcing Channel</b></td><td>Tìm mặt bằng ở đâu cho đủ nhanh?</td><td>Kết nối kênh chủ nhà và môi giới theo khu ưu tiên, để mặt bằng đưa về đúng khu đã được lọc</td><td>Luồng mặt bằng đầu vào có định hướng, thay cho nhận tin rời rạc</td></tr>
+<tr><td><b>7. Ra quyết định</b></td><td>Điểm này mở, mở có điều kiện hay không mở?</td><td>Đặt cạnh nhau ba con số (doanh thu ước tính, năng lực vận hành, điểm hoà vốn) và các biến đo tại chỗ (tầm nhìn từ đường, mặt tiền, chỗ đỗ xe máy, khoảng cách đối thủ gần nhất, giờ mở cửa), rồi qua LIR cho điểm sắp cọc</td><td>Phiếu quyết định MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ, mỗi điều kiện có người phụ trách và hạn xử lý</td></tr>
+</tbody>
+</table>
 </div>
 
-<div class="unlock-card uc-green">
-<div class="uc-label">Phân tích độ tuổi</div>
-<div class="uc-title">4 nhóm gộp → 7 nhóm chi tiết</div>
-<div class="uc-row free"><span>✕</span><span>Bản trải nghiệm: 00–14 / 15–44 / 45–64 / 65+. Nhóm 15–44 gộp chung — không đọc được tệp khách F&amp;B.</span></div>
-<div class="uc-row paid"><span>✓</span><span>Bản Nâng cấp: tách thành 7 nhóm, riêng nam/nữ. Thấy được nhóm 15–24 và 25–34 — hai tệp chủ lực của hầu hết F&amp;B.</span></div>
+<h3 style="margin:34px 0 8px">Module hỗ trợ Radar</h3>
+<p class="sub" style="margin-bottom:14px">Bảy chặng trên là trục chính. Các module dưới đây bổ trợ cho Radar, xây theo yêu cầu, phạm vi chốt khi báo giá.</p>
+<div class="feature-grid">
+<div class="feature"><b>🗂️ Dữ liệu mạng lưới và kiểm tra toạ độ</b>Thu thập mạng lưới điểm bán của một thương hiệu hoặc một ngành từ nguồn chính thức, kiểm tra toạ độ, loại trùng, báo cáo độ đầy đủ. Dữ liệu chỉ gọi là sẵn sàng phân tích khi đã qua kiểm tra.</div>
+<div class="feature"><b>📘 Báo cáo thị trường theo quý</b>Báo cáo Retail Insights theo ngành hoặc khu vực, có bản công khai và bản chuyên sâu cho nội bộ.</div>
+<div class="feature"><b>🔎 Kiểm tra trước khi cọc</b>Luồng đầu vào cho đội mặt bằng: nhập một điểm, nhận lại các cờ rủi ro và dữ liệu còn thiếu trước khi đặt cọc.</div>
+<div class="feature"><b>🤖 Lớp tự động hoá mở rộng</b>Nền tảng dữ liệu làm hệ thống ghi nhận, lớp tự động hoá đề xuất ứng viên và đánh giá theo nhiệm vụ. Người ra quyết định vẫn là con người, mỗi cổng duyệt đều có người ký.</div>
+</div>
+<p class="note" style="margin-top:14px">Nhãn hình thức triển khai: <span class="mod-tag mt-p">Nền tảng</span> chạy trên Mapdy · <span class="mod-tag mt-s">Dịch vụ</span> Mapdy thực hiện · <span class="mod-tag mt-h">Bàn giao</span> chuyển cho Thương hiệu vận hành.</p>
+</div>
+</section>
+
+<!-- ═══ CƠ CẤU BÁO GIÁ 3 LỚP ═══ -->
+<section class="section" id="structure">
+<div class="wrap">
+<div class="section-head"><div>
+<h2>Cơ cấu báo giá: từ gói dữ liệu đến giải pháp may đo</h2>
+<p class="sub">Mapdy báo giá theo ba lớp. Thương hiệu chọn một lớp hoặc ghép nhiều lớp. Lớp 1 và lớp 2 có giá niêm yết ở các phần bên dưới. Lớp 3 được báo theo phạm vi sau khi hai bên chốt bài toán.</p>
+</div></div>
+<div class="layer3">
+<div class="card">
+<span class="tag">Lớp 1</span>
+<h3>Nền tảng dữ liệu</h3>
+<p class="sub">Dùng ngay, tự phục vụ, không cần dự án.</p>
+<ul><li>Gói Starter, Growth theo tháng hoặc năm</li><li>Data Report 500.000đ/điểm để sàng lọc</li><li>LIR 5.000.000đ/điểm để ra quyết định</li></ul>
+<div class="price-line">Giá niêm yết <small>xem mục Gói tháng</small></div>
+<span class="mod-tag mt-p">Nền tảng</span>
+</div>
+<div class="card">
+<span class="tag">Lớp 2</span>
+<h3>Chuẩn hoá đội mở điểm</h3>
+<p class="sub">Một quy trình chung cho cả đội và nhiều thành phố.</p>
+<ul><li>Enterprise: tiêu chí chấm điểm riêng, dashboard, phiếu GO / GWC / NO-GO</li><li>Training, review mở rộng theo quý, phân tích chồng lấn</li><li>Chiết khấu LIR theo gói</li></ul>
+<div class="price-line">Giá niêm yết <small>xem mục Enterprise</small></div>
+<span class="mod-tag mt-p">Nền tảng</span><span class="mod-tag mt-s">Dịch vụ</span>
+</div>
+<div class="card">
+<span class="tag">Lớp 3 · Mở rộng</span>
+<h3>Giải pháp may đo</h3>
+<p class="sub">Dựng hệ thống riêng quanh mô hình, dữ liệu và quy trình của Thương hiệu.</p>
+<ul><li>Chọn các module ở mục Giải pháp, ghép thành một hệ thống</li><li>Bàn giao chạy trên hạ tầng của Thương hiệu hoặc Mapdy vận hành</li><li>Có nghiệm thu, bảo hành và chỉnh sửa theo thoả thuận</li></ul>
+<div class="price-line">Báo theo phạm vi <small>sau buổi chốt bài toán</small></div>
+<span class="mod-tag mt-s">Dịch vụ</span><span class="mod-tag mt-h">Bàn giao</span>
+</div>
 </div>
 
-<div class="unlock-card uc-yellow">
-<div class="uc-label">Dân số ban ngày</div>
-<div class="uc-title">Không có → Văn phòng + Trường học</div>
-<div class="uc-row free"><span>✕</span><span>Bản trải nghiệm: chỉ thấy dân số thường trú. Không biết khu vực đó ban ngày có ai không.</span></div>
-<div class="uc-row paid"><span>✓</span><span>Bản Nâng cấp: số người hoạt động ban ngày từ tòa văn phòng và trường học trong vùng — biết khu vực sống hay làm việc.</span></div>
+<h3 style="margin:34px 0 8px">Báo giá may đo được tính từ những yếu tố nào?</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Yếu tố</th><th>Câu hỏi để chốt</th><th>Ảnh hưởng đến báo giá</th></tr></thead>
+<tbody>
+<tr><td><b>Số module</b></td><td>Làm đến chặng nào: chỉ lọc khu vực, hay đủ đến phiếu quyết định?</td><td>Mỗi module là một hạng mục riêng. Làm nhiều module cùng lúc có thể được ưu đãi, mức chốt khi báo giá</td></tr>
+<tr><td><b>Phạm vi địa lý</b></td><td>Một khu, một thành phố hay nhiều tỉnh?</td><td>Phạm vi càng rộng, khối lượng quét, kiểm tra và cập nhật dữ liệu càng lớn</td></tr>
+<tr><td><b>Số format và thương hiệu</b></td><td>Một format hay nhiều format, một thương hiệu hay cả danh mục?</td><td>Mỗi format cần bộ tiêu chí và hiệu chuẩn riêng</td></tr>
+<tr><td><b>Dữ liệu của Thương hiệu</b></td><td>Có danh sách cửa hàng, doanh thu từng cửa hàng, vốn đầu tư thực tế không?</td><td>Có dữ liệu thật thì ước tính sát hơn, thiếu thì phải dùng giả định và ghi rõ độ tin cậy thấp hơn</td></tr>
+<tr><td><b>Hình thức bàn giao</b></td><td>Mapdy vận hành, hay chạy trên hạ tầng của Thương hiệu?</td><td>Bàn giao cần thêm xây dựng, kiểm thử và đào tạo, nhưng Thương hiệu tự chủ vận hành</td></tr>
+<tr><td><b>Dữ liệu Mapdy sau bàn giao</b></td><td>Hệ thống còn gọi dữ liệu Mapdy qua API không, tần suất cập nhật ra sao?</td><td>Tính thành gói dữ liệu định kỳ, tách khỏi phí xây dựng một lần</td></tr>
+<tr><td><b>Bảo hành và chỉnh sửa</b></td><td>Thời hạn bảo hành và số lần chỉnh sửa sau nghiệm thu?</td><td>Chốt trong hợp đồng, ngoài phạm vi thì báo riêng</td></tr>
+</tbody>
+</table>
 </div>
+<div class="warn" style="margin-top:18px">Báo giá may đo thường gồm hai phần: phí xây dựng một lần và phí dữ liệu định kỳ nếu hệ thống tiếp tục dùng dữ liệu Mapdy. Mapdy không tự đặt một mức giá chung trước khi biết phạm vi.</div>
+</div>
+</section>
 
+<!-- ═══ HÀNH TRÌNH ═══ -->
+<section class="section" id="journey">
+<div class="wrap">
+<div class="section-head"><div><h2>Hành trình ra quyết định đúng</h2><p class="sub">Logic Mapdy: có dữ liệu để lọc, có khảo sát để kiểm chứng, có LIR để ra quyết định trước khi xuống tiền.</p></div></div>
+<div class="flow">
+<div class="step"><div class="step-num">1</div><div class="step-icon">🔍</div><h3>Quét khu vực</h3><p>Chọn vùng muốn nghiên cứu trên bản đồ Mapdy.</p></div>
+<div class="step"><div class="step-num">2</div><div class="step-icon">📊</div><h3>Data Report</h3><p>Sàng lọc 5–10 vị trí bằng lượt báo cáo trong gói tháng.</p><span class="pill">500.000đ/điểm</span></div>
+<div class="step"><div class="step-num">3</div><div class="step-icon">📋</div><h3>Rút gọn 2–3 điểm</h3><p>Chọn điểm đáng đầu tư thời gian khảo sát. Bỏ phần còn lại.</p></div>
+<div class="step"><div class="step-num">4</div><div class="step-icon">🚶</div><h3>Khảo sát thực địa</h3><p>Đo đạc, chụp ảnh, kiểm tra mặt tiền, chỗ đậu xe, bố trí thực tế.</p></div>
+<div class="step"><div class="step-num">5</div><div class="step-icon">🎯</div><h3>Mua LIR</h3><p>Phân tích theo mô hình &amp; tệp khách cụ thể.</p><span class="pill">5.000.000đ/điểm</span></div>
+<div class="step"><div class="step-num">6</div><div class="step-icon">✅</div><h3>Quyết định</h3><p>MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ.</p></div>
 </div>
-<div class="warn" style="margin-top:4px">
-<b>Ngoài ra:</b> Bản Nâng cấp mở thêm Tool vẽ Đa giác, lượt xuất báo cáo PDF, so sánh đa vị trí — và Growth mở thêm Isochrone (vùng tiếp cận theo đường thật).
-</div>
+<div class="warn" style="margin-top:18px">Chấm điểm 4T trong LIR = phân tích quyết định theo mô hình kinh doanh cụ thể — không thay được bằng Data Report.</div>
 </div>
 </section>
 
@@ -112,8 +308,8 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 <section class="section" id="compare">
 <div class="wrap">
 <div class="section-head"><div>
-<h2>Hai sản phẩm — hai nhiệm vụ khác nhau</h2>
-<p class="sub">Mapdy có 2 sản phẩm chính. Cần tách rõ mục đích, cách mua và thời điểm sử dụng.</p>
+<h2>Sản phẩm lẻ: Data Report và LIR</h2>
+<p class="sub">Đây là hai sản phẩm mua rời theo từng điểm, thuộc Lớp 1 của cơ cấu báo giá. Thương hiệu dùng khi cần tra cứu hoặc thẩm định một điểm cụ thể, không phải trục chính của giải pháp.</p>
 </div></div>
 <div class="principle-band">
 <div class="principle-grid">
@@ -173,19 +369,40 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 </div>
 </section>
 
-<!-- ═══ HÀNH TRÌNH ═══ -->
-<section class="section" id="journey">
+<!-- ═══ FREE → PAID UNLOCK ═══ -->
+<section class="section" id="unlock">
 <div class="wrap">
-<div class="section-head"><div><h2>Hành trình ra quyết định đúng</h2><p class="sub">Logic Mapdy: có dữ liệu để lọc, có khảo sát để kiểm chứng, có LIR để ra quyết định trước khi xuống tiền.</p></div></div>
-<div class="flow">
-<div class="step"><div class="step-num">1</div><div class="step-icon">🔍</div><h3>Quét khu vực</h3><p>Chọn vùng muốn nghiên cứu trên bản đồ Mapdy.</p></div>
-<div class="step"><div class="step-num">2</div><div class="step-icon">📊</div><h3>Data Report</h3><p>Sàng lọc 5–10 vị trí bằng lượt báo cáo trong gói tháng.</p><span class="pill">500.000đ/điểm</span></div>
-<div class="step"><div class="step-num">3</div><div class="step-icon">📋</div><h3>Rút gọn 2–3 điểm</h3><p>Chọn điểm đáng đầu tư thời gian khảo sát. Bỏ phần còn lại.</p></div>
-<div class="step"><div class="step-num">4</div><div class="step-icon">🚶</div><h3>Khảo sát thực địa</h3><p>Đo đạc, chụp ảnh, kiểm tra mặt tiền, chỗ đậu xe, bố trí thực tế.</p></div>
-<div class="step"><div class="step-num">5</div><div class="step-icon">🎯</div><h3>Mua LIR</h3><p>Phân tích theo mô hình &amp; tệp khách cụ thể.</p><span class="pill">5.000.000đ/điểm</span></div>
-<div class="step"><div class="step-num">6</div><div class="step-icon">✅</div><h3>Quyết định</h3><p>MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ.</p></div>
+<div class="section-head"><div>
+<h2>3 thứ bạn thấy ngay khi nâng cấp</h2>
+<p class="sub">So sánh trực tiếp những gì Bản trải nghiệm giới hạn và Bản Nâng cấp mở ra — trên cùng một điểm, cùng một bản đồ.</p>
+</div></div>
+<div class="unlock-grid">
+
+<div class="unlock-card uc-blue">
+<div class="uc-label">Bán kính phân tích</div>
+<div class="uc-title">1km cố định → tùy chỉnh 3km</div>
+<div class="uc-row free"><span>✕</span><span>Bản trải nghiệm: bán kính cứng 1km. Diện tích 3.14 km². Không thể kéo rộng hơn.</span></div>
+<div class="uc-row paid"><span>✓</span><span>Bản Nâng cấp: Tool Bán kính thương mại tùy chỉnh đến 3km. Diện tích 28 km². Thấy toàn bộ vùng thương mại thực tế.</span></div>
 </div>
-<div class="warn" style="margin-top:18px">Chấm điểm 4T trong LIR = phân tích quyết định theo mô hình kinh doanh cụ thể — không thay được bằng Data Report.</div>
+
+<div class="unlock-card uc-green">
+<div class="uc-label">Phân tích độ tuổi</div>
+<div class="uc-title">4 nhóm gộp → 7 nhóm chi tiết</div>
+<div class="uc-row free"><span>✕</span><span>Bản trải nghiệm: 00–14 / 15–44 / 45–64 / 65+. Nhóm 15–44 gộp chung — không đọc được tệp khách F&amp;B.</span></div>
+<div class="uc-row paid"><span>✓</span><span>Bản Nâng cấp: tách thành 7 nhóm, riêng nam/nữ. Thấy được nhóm 15–24 và 25–34 — hai tệp chủ lực của hầu hết F&amp;B.</span></div>
+</div>
+
+<div class="unlock-card uc-yellow">
+<div class="uc-label">Dân số ban ngày</div>
+<div class="uc-title">Không có → Văn phòng + Trường học</div>
+<div class="uc-row free"><span>✕</span><span>Bản trải nghiệm: chỉ thấy dân số thường trú. Không biết khu vực đó ban ngày có ai không.</span></div>
+<div class="uc-row paid"><span>✓</span><span>Bản Nâng cấp: số người hoạt động ban ngày từ tòa văn phòng và trường học trong vùng — biết khu vực sống hay làm việc.</span></div>
+</div>
+
+</div>
+<div class="warn" style="margin-top:4px">
+<b>Ngoài ra:</b> Bản Nâng cấp mở thêm Tool vẽ Đa giác, lượt xuất báo cáo PDF, so sánh đa vị trí — và Growth mở thêm Isochrone (vùng tiếp cận theo đường thật).
+</div>
 </div>
 </section>
 
@@ -237,7 +454,7 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 </section>
 
 <!-- ═══ ENTERPRISE ═══ -->
-<section class="section">
+<section class="section" id="enterprise">
 <div class="wrap enterprise">
 <div class="card">
 <span class="tag">Enterprise</span>
@@ -254,6 +471,72 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 <div class="feature"><b>📅 Quarterly Expansion Review</b>Review chiến lược mở điểm, vùng ưu tiên, vùng bão hòa định kỳ.</div>
 <div class="feature"><b>🗺️ Phân tích Cannibalization</b>Đánh giá rủi ro cạnh tranh nội bộ giữa các điểm trong cùng thương hiệu.</div>
 </div>
+</div>
+</section>
+
+<!-- ═══ GIẢI PHÁP MAY ĐO: BÀN GIAO, LỘ TRÌNH, ĐIỀU KHOẢN ═══ -->
+<section class="section" id="tailored">
+<div class="wrap">
+<div class="section-head"><div>
+<h2>Giải pháp may đo: bàn giao, lộ trình và điều khoản</h2>
+<p class="sub">Phần này dành cho Thương hiệu muốn một hệ thống riêng. Gói dữ liệu ở trên vẫn dùng được song song.</p>
+</div></div>
+
+<h3 style="margin:0 0 10px">Ba cách nhận giải pháp</h3>
+<div class="layer3">
+<div class="card">
+<span class="mod-tag mt-p">Nền tảng</span>
+<h3>Mapdy vận hành</h3>
+<ul><li>Hệ thống chạy trên nền tảng Mapdy, đội Thương hiệu đăng nhập sử dụng</li><li>Mapdy cập nhật dữ liệu và hiệu chỉnh định kỳ</li><li>Phù hợp khi muốn bắt đầu nhanh, ít đầu tư kỹ thuật</li></ul>
+</div>
+<div class="card">
+<span class="mod-tag mt-h">Bàn giao</span>
+<h3>Hệ thống chạy trên hạ tầng của Thương hiệu</h3>
+<ul><li>Triển khai trên máy chủ của Thương hiệu, gọi dữ liệu Mapdy qua API</li><li>Thời gian xây dựng thường 30 đến 45 ngày, chốt theo phạm vi</li><li>Phù hợp khi dữ liệu cửa hàng cần giữ nội bộ</li></ul>
+</div>
+<div class="card">
+<span class="mod-tag mt-s">Dịch vụ</span>
+<h3>Radar theo đợt</h3>
+<ul><li>Mapdy chạy Radar cho một khu vực hoặc một format và giao kết quả</li><li>Thời gian thường khoảng 30 ngày</li><li>Phù hợp để thử trước khi dựng hệ thống riêng</li></ul>
+</div>
+</div>
+
+<h3 style="margin:34px 0 10px">Lộ trình triển khai tham khảo</h3>
+<div class="flow">
+<div class="step"><div class="step-num">1</div><div class="step-icon">📝</div><h3>Chốt bài toán</h3><p>Mô hình, format, khu vực, dữ liệu sẵn có, hình thức bàn giao.</p></div>
+<div class="step"><div class="step-num">2</div><div class="step-icon">✍️</div><h3>Ký và khởi động</h3><p>Ký hợp đồng, thanh toán đợt 1, khởi động ngay tuần đầu (Ngày 0).</p></div>
+<div class="step"><div class="step-num">3</div><div class="step-icon">🧪</div><h3>Thử nghiệm</h3><p>Chạy thử trên khu vực hoặc format đã chọn, khoảng Ngày 30.</p></div>
+<div class="step"><div class="step-num">4</div><div class="step-icon">✅</div><h3>Nghiệm thu</h3><p>Đối chiếu tiêu chí đã chốt từ đầu, khoảng Ngày 30 đến 45.</p></div>
+<div class="step"><div class="step-num">5</div><div class="step-icon">🛠️</div><h3>Bảo hành</h3><p>Sửa lỗi và chỉnh sửa theo thời hạn đã thoả thuận.</p></div>
+</div>
+
+<h3 style="margin:34px 0 10px">Nên bắt đầu bằng một pilot nhỏ</h3>
+<div class="card">
+<p class="sub" style="margin-top:0">Pilot được thiết kế gọn: một khu vực, một format, khoảng 30 ngày. Mục tiêu là để Thương hiệu thấy hệ thống chạy trên chính dữ liệu của mình trước khi mở rộng phạm vi.</p>
+<div class="feature-grid">
+<div class="feature"><b>Danh sách khu ưu tiên</b>Shortlist khu vực có xếp hạng và lý do.</div>
+<div class="feature"><b>Radar đối thủ</b>Bản đồ đối thủ trong khu vực của pilot.</div>
+<div class="feature"><b>Watchlist</b>Danh sách mặt bằng theo dõi kèm tổng quan từng điểm.</div>
+<div class="feature"><b>Tiêu chí MỞ / KHÔNG MỞ</b>Bộ tiêu chí quyết định đã thử trên các điểm thật của pilot.</div>
+</div>
+</div>
+
+<h3 style="margin:34px 0 10px">Các điểm cần chốt khi ký</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Điểm cần chốt</th><th>Vì sao quan trọng</th></tr></thead>
+<tbody>
+<tr><td><b>Thuế VAT</b></td><td>Báo giá là giá chưa hay đã gồm VAT, ghi rõ trong hợp đồng</td></tr>
+<tr><td><b>Thời hạn bảo hành</b></td><td>Quy định khoảng thời gian sửa lỗi miễn phí và số lần chỉnh sửa sau nghiệm thu</td></tr>
+<tr><td><b>Chạy song song hay nối tiếp</b></td><td>Làm nhiều module cùng lúc thì nhanh hơn nhưng cần Thương hiệu có đầu mối xử lý song song</td></tr>
+<tr><td><b>Gói dữ liệu sau bàn giao</b></td><td>Hệ thống có tiếp tục gọi dữ liệu Mapdy qua API không, gói nào, cập nhật bao lâu một lần</td></tr>
+<tr><td><b>Tiến độ thanh toán</b></td><td>Thường chia hai đợt, đợt 1 khi ký, đợt 2 khi nghiệm thu. Tỷ lệ chốt khi báo giá</td></tr>
+<tr><td><b>Dữ liệu của Thương hiệu</b></td><td>Phạm vi dữ liệu cửa hàng được cung cấp, ai được truy cập và cách bảo mật</td></tr>
+<tr><td><b>Tiêu chí nghiệm thu</b></td><td>Viết thành điều kiện đo được trước khi bắt đầu, để nghiệm thu không phụ thuộc cảm nhận</td></tr>
+</tbody>
+</table>
+</div>
+<div class="warn" style="margin-top:18px">Bước tiếp theo: xác nhận phạm vi, ký hợp đồng, thanh toán đợt 1 và khởi động ngay tuần đầu. Những điểm chưa chốt ở trên để hai bên thống nhất, không tự đặt giá trị.</div>
 </div>
 </section>
 
@@ -293,6 +576,39 @@ a{color:inherit;text-decoration:none}.progress{position:fixed;left:0;top:0;heigh
 <tr><td>Chiết khấu LIR</td><td class="no-icon">❌</td><td>0%</td><td class="star">15%</td><td class="star">40%</td></tr>
 <tr class="hl-row"><td><b>Dữ liệu cửa hàng</b></td><td class="free-muted">—</td><td class="star">Tối đa 5</td><td class="star">Tối đa 20</td><td class="star">Không giới hạn</td></tr>
 <tr class="hl-row"><td><b>Dữ liệu khách hàng</b></td><td class="free-muted">—</td><td class="star">Tối đa 100 / cửa hàng</td><td class="star">Tối đa 200 / cửa hàng</td><td class="star">Tối đa 500 / cửa hàng</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- ═══ CHỌN GÓI ═══ -->
+<section class="section" id="decision">
+<div class="wrap">
+<div class="section-head"><div><h2>Nên chọn gói nào?</h2><p class="sub">Hai câu hỏi để chọn đúng gói ngay.</p></div></div>
+<div class="grid-2">
+<div class="card">
+<div class="mini-title">Câu hỏi 1</div>
+<p style="font-size:19px;font-weight:850;margin:8px 0 16px">Bạn đang tìm mấy điểm cùng lúc?</p>
+<div class="li" style="margin-bottom:10px"><span>→</span><span><b>1 điểm, không vội:</b> Starter 990k đủ dùng. 150 lượt ≈ 30 vị trí / tháng — đủ để tìm 3–6 điểm bán.</span></div>
+<div class="li"><span>→</span><span><b>Nhiều điểm song song:</b> Growth 3.900k. 350 lượt ≈ 70 vị trí — có thêm Isochrone để không nhầm vùng "đông nhưng khó vào".</span></div>
+</div>
+<div class="card">
+<div class="mini-title">Câu hỏi 2</div>
+<p style="font-size:19px;font-weight:850;margin:8px 0 16px">Bạn sắp cọc / ký thuê chưa?</p>
+<div class="li" style="margin-bottom:10px"><span>→</span><span><b>Chưa — còn đang xem:</b> Dùng gói tháng để sàng lọc. Chưa cần LIR.</span></div>
+<div class="li"><span>→</span><span><b>Sắp cọc / ký:</b> Mua LIR cho điểm đó. Bất kể đang dùng gói nào — LIR là lớp phân tích quyết định, không thay bằng Data Report.</span></div>
+</div>
+</div>
+<div class="table-wrap" style="margin-top:18px">
+<table>
+<thead><tr><th>Tình huống</th><th>Gói phù hợp</th><th>Cần LIR?</th><th>Mục tiêu đầu ra</th></tr></thead>
+<tbody>
+<tr><td>Mới nghiên cứu, chưa biết nên nhìn vào đâu</td><td>Starter</td><td>Chưa cần</td><td>Hiểu khu vực, chọn điểm đáng đi xem</td></tr>
+<tr><td>Đang có 3–6 mặt bằng, cần sàng lọc nhanh</td><td>Growth <span class="star">★</span></td><td>Cân nhắc khi rút gọn danh sách</td><td>Rút xuống 2–3 điểm đáng phân tích sâu</td></tr>
+<tr><td>Founder / nhà đầu tư mở 2–5 điểm song song</td><td>Growth hoặc Enterprise</td><td>Khuyến nghị theo điểm sắp xuống tiền</td><td>So sánh đa địa điểm, chuẩn hóa danh sách mặt bằng</td></tr>
+<tr><td>Sắp ký / cọc mặt bằng — cần quyết định mở / không mở</td><td>Bất kỳ gói + LIR</td><td><b>NÊN CÓ</b></td><td>MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ</td></tr>
+<tr><td>Chuỗi / đội expansion mở 5+ điểm/năm</td><td>Enterprise</td><td>Discount 40%</td><td>Chuẩn hóa quy trình toàn đội</td></tr>
 </tbody>
 </table>
 </div>
@@ -388,43 +704,13 @@ Hết lượt truy xuất trước cuối tháng? Top-up theo giá gói tháng �
 </div>
 </section>
 
-<!-- ═══ CHỌN GÓI ═══ -->
-<section class="section" id="decision">
-<div class="wrap">
-<div class="section-head"><div><h2>Nên chọn gói nào?</h2><p class="sub">Hai câu hỏi để chọn đúng gói ngay.</p></div></div>
-<div class="grid-2">
-<div class="card">
-<div class="mini-title">Câu hỏi 1</div>
-<p style="font-size:19px;font-weight:850;margin:8px 0 16px">Bạn đang tìm mấy điểm cùng lúc?</p>
-<div class="li" style="margin-bottom:10px"><span>→</span><span><b>1 điểm, không vội:</b> Starter 990k đủ dùng. 150 lượt ≈ 30 vị trí / tháng — đủ để tìm 3–6 điểm bán.</span></div>
-<div class="li"><span>→</span><span><b>Nhiều điểm song song:</b> Growth 3.900k. 350 lượt ≈ 70 vị trí — có thêm Isochrone để không nhầm vùng "đông nhưng khó vào".</span></div>
-</div>
-<div class="card">
-<div class="mini-title">Câu hỏi 2</div>
-<p style="font-size:19px;font-weight:850;margin:8px 0 16px">Bạn sắp cọc / ký thuê chưa?</p>
-<div class="li" style="margin-bottom:10px"><span>→</span><span><b>Chưa — còn đang xem:</b> Dùng gói tháng để sàng lọc. Chưa cần LIR.</span></div>
-<div class="li"><span>→</span><span><b>Sắp cọc / ký:</b> Mua LIR cho điểm đó. Bất kể đang dùng gói nào — LIR là lớp phân tích quyết định, không thay bằng Data Report.</span></div>
-</div>
-</div>
-<div class="table-wrap" style="margin-top:18px">
-<table>
-<thead><tr><th>Tình huống</th><th>Gói phù hợp</th><th>Cần LIR?</th><th>Mục tiêu đầu ra</th></tr></thead>
-<tbody>
-<tr><td>Mới nghiên cứu, chưa biết nên nhìn vào đâu</td><td>Starter</td><td>Chưa cần</td><td>Hiểu khu vực, chọn điểm đáng đi xem</td></tr>
-<tr><td>Đang có 3–6 mặt bằng, cần sàng lọc nhanh</td><td>Growth <span class="star">★</span></td><td>Cân nhắc khi rút gọn danh sách</td><td>Rút xuống 2–3 điểm đáng phân tích sâu</td></tr>
-<tr><td>Founder / nhà đầu tư mở 2–5 điểm song song</td><td>Growth hoặc Enterprise</td><td>Khuyến nghị theo điểm sắp xuống tiền</td><td>So sánh đa địa điểm, chuẩn hóa danh sách mặt bằng</td></tr>
-<tr><td>Sắp ký / cọc mặt bằng — cần quyết định mở / không mở</td><td>Bất kỳ gói + LIR</td><td><b>NÊN CÓ</b></td><td>MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ</td></tr>
-<tr><td>Chuỗi / đội expansion mở 5+ điểm/năm</td><td>Enterprise</td><td>Discount 40%</td><td>Chuẩn hóa quy trình toàn đội</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-
 <!-- ═══ FAQ ═══ -->
-<section class="section">
+<section class="section" id="faq">
 <div class="wrap">
 <div class="accordion">
+<div class="acc"><button>Gói dữ liệu và giải pháp may đo khác nhau thế nào?<span>＋</span></button><div class="acc-body">Gói dữ liệu là sản phẩm có sẵn, giá niêm yết, dùng ngay. Giải pháp may đo là dự án dựng hệ thống riêng theo mô hình, dữ liệu và quy trình của Thương hiệu, báo giá theo phạm vi. Hai bên có thể dùng song song: nhiều Thương hiệu giữ gói dữ liệu để tra cứu hằng ngày và dùng giải pháp may đo cho phần chuẩn hoá và quyết định.</div></div>
+<div class="acc"><button>Có nên làm đủ mọi module ngay từ đầu không?<span>＋</span></button><div class="acc-body">Không nên. Cách an toàn là làm pilot một khu vực, một format trong khoảng 30 ngày, xem hệ thống chạy trên dữ liệu thật rồi mới mở rộng. Mapdy ưu tiên giúp Thương hiệu tránh chọn nhầm hơn là bán nhiều module.</div></div>
+<div class="acc"><button>Ước tính doanh thu trong giải pháp có phải cam kết không?<span>＋</span></button><div class="acc-body">Không. Đây là ước tính hỗ trợ ra quyết định, lấy mức thận trọng từ nhiều cách tính độc lập, kèm dải sai số và cờ cảnh báo. Mapdy không bảo đảm doanh thu của một cửa hàng.</div></div>
 <div class="acc open"><button>Data Report có thay LIR được không?<span>＋</span></button><div class="acc-body">Không. Data Report giúp nhìn thấy dữ liệu khu vực và sàng lọc sơ bộ. LIR phân tích theo mô hình kinh doanh cụ thể, tệp khách cụ thể và rủi ro mặt bằng cụ thể để đi tới quyết định MỞ / MỞ CÓ ĐIỀU KIỆN / KHÔNG MỞ.</div></div>
 <div class="acc"><button>Lượt báo cáo tháng có đổi sang LIR được không?<span>＋</span></button><div class="acc-body">Không. Lượt báo cáo chỉ dùng để xuất Data Report. LIR là sản phẩm mua riêng theo từng điểm, tách biệt với gói tháng. Gói tháng chỉ ảnh hưởng đến mức chiết khấu LIR khi mua.</div></div>
 <div class="acc"><button>Khi nào nên mua LIR?<span>＋</span></button><div class="acc-body">Khi đã rút gọn danh sách xuống 1–2 điểm, đã khảo sát thực địa sơ bộ, và đang chuẩn bị cọc hoặc ký hợp đồng thuê. LIR không phù hợp khi vẫn còn quá nhiều điểm chưa lọc.</div></div>
@@ -474,7 +760,7 @@ Hết lượt truy xuất trước cuối tháng? Top-up theo giá gói tháng �
 </div>
 
 </main>
-<footer class="footer"><div class="wrap">Mapdy.vn · Location Intelligence Platform for Retail — F&amp;B — Services · Báo giá Founder &amp; đội mở điểm v1.18</div></footer>
+<footer class="footer"><div class="wrap">Mapdy.vn · Location Intelligence Platform for Retail — F&amp;B — Services · Báo giá Founder &amp; đội mở điểm · Bản dành cho Thương hiệu</div></footer>
 <script>
 const fmt = n => new Intl.NumberFormat('vi-VN').format(Math.round(n)) + 'đ';
 const base = 5000000;
